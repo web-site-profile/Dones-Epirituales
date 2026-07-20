@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<!-- SEO Primary -->
+<title>Test de Dones Espirituales — Descubre tus Dones del Espíritu Santo</title>
+<meta name="description" content="Cuestionario gratuito de 72 preguntas para descubrir tus dones espirituales. Identifica tus talentos dados por el Espíritu Santo y cómo usarlos en tu iglesia y ministerio cristiano.">
+<meta name="keywords" content="dones espirituales, test dones espirituales, cuestionario dones espirituales, dones del Espíritu Santo, descubrir dones, iglesia, ministerio cristiano, regalos espirituales, test cristiano, inventario dones espirituales, dones espirituales test gratis, dones espirituales en la biblia, cuestionario cristiano, test espiritual, descubrir mi don espiritual">
+<meta name="author" content="Ministerio Cristiano">
+<meta name="robots" content="index, follow">
+
+<!-- Geo -->
+<meta name="geo.region" content="CL">
+<meta name="geo.placename" content="Chile">
+<meta name="geo.position" content="-33.4489;-70.6693">
+<meta name="ICBM" content="-33.4489, -70.6693">
+<meta name="language" content="es">
+<meta http-equiv="content-language" content="es-CL">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Test de Dones Espirituales — Descubre tus Dones del Espíritu Santo">
+<meta property="og:description" content="Cuestionario gratuito de 72 preguntas para descubrir tus dones espirituales. Identifica cómo Dios te ha equipado para servir.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Test de Dones Espirituales">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Test de Dones Espirituales — Descubre tus Dones">
+<meta name="twitter:description" content="Cuestionario gratuito de 72 preguntas para descubrir tus dones espirituales.">
+
+<!-- Theme -->
+<meta name="theme-color" content="#141B2E">
+<meta name="color-scheme" content="dark">
+
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Test de Dones Espirituales",
+  "description": "Cuestionario de 72 preguntas para descubrir tus dones espirituales según la Biblia. Identifica tus dones del Espíritu Santo.",
+  "inLanguage": "es",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Test de Dones Espirituales"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "Dones Espirituales",
+    "description": "Los dones espirituales son habilidades dadas por el Espíritu Santo para el servicio cristiano según la Biblia."
+  },
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Cristianos interesados en descubrir sus dones espirituales"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --ink:#141B2E;
+    --ink-2:#1E2A45;
+    --parchment:#F3ECDA;
+    --parchment-dim:#E4D9BE;
+    --gold:#C89B3C;
+    --gold-bright:#E3B95C;
+    --teal:#1F4B43;
+    --burgundy:#7A2E3B;
+    --text-soft:rgba(243,236,218,0.72);
+    --radius:14px;
+    --serif:'Iowan Old Style','Palatino Linotype','Georgia',serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --mono:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:
+      radial-gradient(1200px 600px at 15% -10%, rgba(200,155,60,0.16), transparent 60%),
+      radial-gradient(900px 500px at 100% 110%, rgba(122,46,59,0.18), transparent 55%),
+      var(--ink);
+    color:var(--parchment);
+    font-family:var(--sans);
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:720px;
+    margin:0 auto;
+    padding:28px 20px 60px;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  header.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:8px;
+    opacity:0.9;
+  }
+  .rose-mini{width:26px;height:26px;flex:none;}
+  .brand-name{
+    font-family:var(--serif);
+    letter-spacing:0.04em;
+    font-size:14px;
+    text-transform:uppercase;
+    color:var(--text-soft);
+  }
+  .screen{display:none;flex:1;flex-direction:column;}
+  .screen.active{display:flex;}
+
+  /* WELCOME */
+  #screen-welcome{justify-content:center;text-align:center;padding:20px 0;}
+  #screen-welcome h1{
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:clamp(30px,6vw,46px);
+    line-height:1.12;
+    margin:18px 0 14px;
+    color:var(--parchment);
+  }
+  #screen-welcome h1 em{
+    font-style:italic;
+    color:var(--gold-bright);
+  }
+  #screen-welcome p.lead{
+    font-size:16px;
+    line-height:1.6;
+    color:var(--text-soft);
+    max-width:480px;
+    margin:0 auto 30px;
+  }
+  .meta-row{
+    display:flex;
+    justify-content:center;
+    gap:22px;
+    margin-bottom:34px;
+    flex-wrap:wrap;
+  }
+  .meta-item{
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--text-soft);
+    letter-spacing:0.03em;
+    display:flex;
+    align-items:center;
+    gap:7px;
+  }
+  .meta-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none;}
+
+  input[type=text]{
+    background:rgba(243,236,218,0.06);
+    border:1px solid rgba(200,155,60,0.35);
+    color:var(--parchment);
+    border-radius:10px;
+    padding:14px 16px;
+    font-size:16px;
+    font-family:var(--sans);
+    width:100%;
+    max-width:340px;
+    margin:0 auto 18px;
+    display:block;
+    outline:none;
+    transition:border-color .2s;
+  }
+  input[type=text]:focus{border-color:var(--gold-bright);}
+  input[type=text]::placeholder{color:rgba(243,236,218,0.35);}
+
+  .btn{
+    font-family:var(--sans);
+    font-weight:600;
+    font-size:15px;
+    border:none;
+    border-radius:10px;
+    padding:15px 30px;
+    cursor:pointer;
+    transition:transform .12s ease, filter .15s ease;
+  }
+  .btn:active{transform:scale(0.97);}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--gold-bright),var(--gold));
+    color:var(--ink);
+    box-shadow:0 8px 24px -8px rgba(200,155,60,0.55);
+  }
+  .btn-primary:hover{filter:brightness(1.06);}
+  .btn-primary:focus-visible, .btn-ghost:focus-visible, .scale-btn:focus-visible, .nav-btn:focus-visible{
+    outline:2px solid var(--gold-bright);
+    outline-offset:3px;
+  }
+  .btn-ghost{
+    background:transparent;
+    color:var(--text-soft);
+    border:1px solid rgba(243,236,218,0.25);
+  }
+  .btn-ghost:hover{border-color:var(--gold);color:var(--parchment);}
+  
+  #btnStart {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .resume-banner{
+    background:rgba(200,155,60,0.1);
+    border:1px solid rgba(200,155,60,0.35);
+    border-radius:12px;
+    padding:16px 18px;
+    max-width:440px;
+    margin:0 auto 26px;
+    text-align:left;
+  }
+  .resume-banner p{margin:0 0 12px;font-size:14px;color:var(--text-soft);line-height:1.5;}
+  .resume-actions{display:flex;gap:10px;flex-wrap:wrap;}
+
+  /* QUIZ */
+  #screen-quiz{padding-top:6px;}
+  .progress-track{
+    height:4px;
+    width:100%;
+    background:rgba(243,236,218,0.12);
+    border-radius:4px;
+    overflow:hidden;
+    margin-bottom:10px;
+  }
+  .progress-fill{
+    height:100%;
+    background:linear-gradient(90deg,var(--gold),var(--gold-bright));
+    border-radius:4px;
+    transition:width .35s ease;
+  }
+  .progress-label{
+    display:flex;
+    justify-content:space-between;
+    font-family:var(--mono);
+    font-size:12px;
+    color:var(--text-soft);
+    margin-bottom:36px;
+    letter-spacing:0.02em;
+  }
+  .quiz-card{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-height:38vh;
+  }
+  .q-number{
+    font-family:var(--mono);
+    color:var(--gold-bright);
+    font-size:13px;
+    margin-bottom:14px;
+  }
+  .q-text{
+    font-family:var(--serif);
+    font-size:clamp(21px,4.2vw,28px);
+    line-height:1.42;
+    color:var(--parchment);
+    margin:0 0 38px;
+  }
+  .scale{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:9px;
+    margin-bottom:14px;
+  }
+  .scale-btn{
+    background:rgba(243,236,218,0.05);
+    border:1.5px solid rgba(243,236,218,0.18);
+    color:var(--parchment);
+    border-radius:12px;
+    padding:14px 4px 10px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  .scale-btn .num{font-family:var(--serif);font-size:20px;}
+  .scale-btn .lbl{font-size:9.5px;text-transform:uppercase;letter-spacing:0.03em;color:var(--text-soft);text-align:center;line-height:1.2;}
+  .scale-btn:hover{border-color:var(--gold);background:rgba(200,155,60,0.08);}
+  .scale-btn.selected{
+    background:linear-gradient(135deg,var(--gold-bright),var(--gold));
+    border-color:var(--gold-bright);
+  }
+  .scale-btn.selected .num, .scale-btn.selected .lbl{color:var(--ink);}
+  .scale-hint{
+    text-align:center;
+    font-size:11.5px;
+    color:rgba(243,236,218,0.4);
+    margin-bottom:30px;
+  }
+  .nav-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+  }
+  .nav-btn{
+    background:transparent;
+    border:1px solid rgba(243,236,218,0.22);
+    color:var(--text-soft);
+    border-radius:10px;
+    padding:12px 20px;
+    font-size:14px;
+    cursor:pointer;
+    transition:all .15s;
+  }
+  .nav-btn:hover:not(:disabled){border-color:var(--gold);color:var(--parchment);}
+  .nav-btn:disabled{opacity:0.3;cursor:not-allowed;}
+
+  /* RESULTS */
+  #screen-results{padding-top:4px;}
+  .res-head{text-align:center;margin-bottom:8px;}
+  .res-head .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:0.08em;color:var(--gold-bright);text-transform:uppercase;}
+  .res-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(26px,5vw,36px);margin:10px 0 6px;}
+  .res-head p{color:var(--text-soft);font-size:14px;max-width:420px;margin:0 auto;line-height:1.5;}
+
+  .wheel-wrap{display:flex;justify-content:center;margin:26px 0 6px;}
+  .wheel-wrap svg{width:100%;max-width:340px;height:auto;}
+
+  .top-gifts{margin:20px 0 8px;display:flex;flex-direction:column;gap:14px;}
+  .gift-card{
+    background:rgba(243,236,218,0.05);
+    border:1px solid rgba(200,155,60,0.28);
+    border-radius:var(--radius);
+    padding:20px;
+  }
+  .gift-card.rank1{border-color:var(--gold-bright);background:rgba(200,155,60,0.09);}
+  .gift-top-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px;}
+  .gift-name{font-family:var(--serif);font-size:21px;color:var(--parchment);}
+  .gift-score{font-family:var(--mono);font-size:13px;color:var(--gold-bright);white-space:nowrap;}
+  .gift-verse{font-family:var(--mono);font-size:11px;color:rgba(243,236,218,0.45);margin-bottom:10px;}
+  .gift-msg{font-size:14.5px;line-height:1.62;color:var(--text-soft);margin:0 0 14px;}
+
+  /* Expandable Bible verses section */
+  .gift-verses-section{margin-top:6px;}
+  .gift-verses-title{
+    font-family:var(--mono);
+    font-size:11px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    color:rgba(243,236,218,0.4);
+    margin-bottom:8px;
+  }
+  .verse-toggle{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+    width:100%;
+    background:rgba(243,236,218,0.04);
+    border:1px solid rgba(243,236,218,0.1);
+    border-radius:8px;
+    padding:10px 14px;
+    cursor:pointer;
+    color:var(--text-soft);
+    font-family:var(--mono);
+    font-size:12px;
+    text-align:left;
+    transition:all .15s;
+    margin-bottom:6px;
+  }
+  .verse-toggle:hover{
+    border-color:rgba(200,155,60,0.35);
+    background:rgba(200,155,60,0.06);
+    color:var(--parchment);
+  }
+  .verse-toggle:focus-visible{
+    outline:2px solid var(--gold-bright);
+    outline-offset:2px;
+  }
+  .verse-toggle .verse-ref{flex:1;font-weight:500;}
+  .verse-toggle .verse-arrow{
+    font-size:10px;
+    transition:transform .2s ease;
+    flex:none;
+    opacity:0.5;
+  }
+  .verse-toggle.open .verse-arrow{transform:rotate(180deg);}
+  .verse-content{
+    display:none;
+    background:rgba(243,236,218,0.03);
+    border-left:2px solid rgba(200,155,60,0.25);
+    padding:10px 14px;
+    margin:0 0 8px 6px;
+    border-radius:0 6px 6px 0;
+    font-size:13.5px;
+    line-height:1.65;
+    color:var(--text-soft);
+    font-style:italic;
+  }
+  .verse-content.open{display:block;}
+  .verse-content .verse-version{
+    display:block;
+    font-family:var(--mono);
+    font-size:10px;
+    color:rgba(243,236,218,0.3);
+    margin-top:6px;
+    font-style:normal;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+  }
+
+  /* All scores - more discreet / collapsible */
+  .all-scores{margin-top:30px;}
+  .all-scores-toggle{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    width:100%;
+    background:transparent;
+    border:1px solid rgba(243,236,218,0.12);
+    border-radius:10px;
+    padding:12px 18px;
+    cursor:pointer;
+    color:var(--text-soft);
+    font-family:var(--serif);
+    font-size:14px;
+    transition:all .15s;
+  }
+  .all-scores-toggle:hover{
+    border-color:rgba(200,155,60,0.3);
+    color:var(--parchment);
+  }
+  .all-scores-toggle:focus-visible{
+    outline:2px solid var(--gold-bright);
+    outline-offset:3px;
+  }
+  .all-scores-toggle .toggle-arrow{
+    font-size:10px;
+    transition:transform .2s ease;
+    opacity:0.5;
+  }
+  .all-scores-toggle.open .toggle-arrow{transform:rotate(180deg);}
+  .all-scores-content{
+    display:none;
+    margin-top:14px;
+    padding-top:14px;
+    border-top:1px solid rgba(243,236,218,0.08);
+  }
+  .all-scores-content.open{display:block;}
+  .bar-row{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+  .bar-label{width:108px;flex:none;font-size:12.5px;color:var(--text-soft);}
+  .bar-track{flex:1;height:8px;background:rgba(243,236,218,0.08);border-radius:6px;overflow:hidden;}
+  .bar-fill{height:100%;border-radius:6px;background:linear-gradient(90deg,var(--teal),var(--gold));}
+  .bar-val{width:22px;flex:none;font-family:var(--mono);font-size:11.5px;text-align:right;color:var(--text-soft);}
+
+  .res-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:36px 0 10px;}
+
+  footer.foot{
+    text-align:center;
+    font-size:11.5px;
+    color:rgba(243,236,218,0.3);
+    margin-top:30px;
+  }
+
+  @media (max-width:480px){
+    .wrap{padding:20px 16px 44px;}
+    .scale-btn{padding:11px 2px 8px;}
+    .scale-btn .lbl{font-size:8.6px;}
+    .bar-label{width:86px;font-size:11.5px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="brand">
+    <svg class="rose-mini" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="none" stroke="#C89B3C" stroke-width="1.2" opacity="0.6"/><circle cx="20" cy="20" r="3.5" fill="#C89B3C"/></svg>
+    <span class="brand-name">Dones Espirituales</span>
+  </header>
+
+  <!-- WELCOME -->
+  <section id="screen-welcome" class="screen active" aria-label="Pantalla de bienvenida">
+    <div id="resumeBanner" class="resume-banner" style="display:none;">
+      <p id="resumeText">Tienes un test en progreso.</p>
+      <div class="resume-actions">
+        <button class="btn btn-primary" id="btnResume">Continuar donde quedé</button>
+        <button class="btn btn-ghost" id="btnRestartFromBanner">Empezar de nuevo</button>
+      </div>
+    </div>
+
+    <h1>Descubre los <em>dones</em><br>que Dios puso en ti</h1>
+    <p class="lead">72 afirmaciones, cinco minutos de quietud. Al final verás con claridad cuáles son tus dones espirituales principales y un mensaje pensado para cada uno.</p>
+
+    <div class="meta-row">
+      <span class="meta-item"><span class="meta-dot"></span>72 preguntas</span>
+      <span class="meta-item"><span class="meta-dot"></span>~10 min</span>
+      <span class="meta-item"><span class="meta-dot"></span>18 dones</span>
+    </div>
+
+    <input type="text" id="nameInput" placeholder="Tu nombre (opcional)" autocomplete="given-name">
+    <button class="btn btn-primary" id="btnStart">Comenzar el test</button>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="screen-quiz" class="screen" aria-label="Cuestionario">
+    <div class="progress-track"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+    <div class="progress-label"><span id="progressText">Pregunta 1 de 72</span><span id="savedTag">Guardado ✓</span></div>
+
+    <div class="quiz-card">
+      <div class="q-number" id="qNumber">01 / 72</div>
+      <p class="q-text" id="qText">Cargando...</p>
+
+      <div class="scale" id="scaleButtons" role="group" aria-label="Escala de respuesta del 0 al 4">
+        <!-- 0..4 buttons injected by JS -->
+      </div>
+      <p class="scale-hint">Toca una opción, o usa las teclas 0–4 en tu teclado</p>
+    </div>
+
+    <div class="nav-row">
+      <button class="nav-btn" id="btnPrev">← Anterior</button>
+      <button class="btn-ghost nav-btn" id="btnPause">Guardar y salir</button>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="screen-results" class="screen" aria-label="Resultados del test">
+    <div class="res-head">
+      <span class="eyebrow">Resultados</span>
+      <h2 id="resTitle">Tus dones principales</h2>
+      <p id="resSubtitle">Esto es lo que tus respuestas revelan.</p>
+    </div>
+
+    <div class="wheel-wrap"><svg id="wheelSvg" viewBox="0 0 320 320"></svg></div>
+
+    <div class="top-gifts" id="topGifts"></div>
+
+    <div class="all-scores">
+      <button class="all-scores-toggle" id="allScoresToggle" aria-expanded="false" aria-controls="allScoresContent">
+        Todos tus puntajes
+        <span class="toggle-arrow" aria-hidden="true">▼</span>
+      </button>
+      <div class="all-scores-content" id="allScoresContent" role="region" aria-label="Detalle de todos los puntajes">
+        <div id="allBars"></div>
+      </div>
+    </div>
+
+    <div class="res-actions">
+      <button class="btn btn-primary" id="btnRetake">Repetir el test</button>
+      <button class="btn btn-ghost" id="btnCopy">Copiar resultados</button>
+    </div>
+  </section>
+
+  <footer class="foot">Basado en el instrumento clásico de descubrimiento de dones espirituales · tus respuestas se guardan solo en tu dispositivo</footer>
+</div>
+
+<script>
+(function(){
+
+  // ---------- DATA ----------
+  const QUESTIONS = [
+   "Disfruto trabajar detrás de la escena, ocupándome de detalles pequeños.",
+   "Por lo general doy un paso adelante y tomo el liderazgo en un grupo donde no lo hay.",
+   "Cuando estoy en un grupo, tiendo a darme cuenta de aquellos que están solos y les ayudo a sentirse parte del grupo.",
+   "Tengo la habilidad de reconocer una necesidad y de hacer el trabajo sin importar lo pequeña que sea la tarea.",
+   "Tengo la habilidad de organizar ideas, personas y proyectos para alcanzar una meta específica.",
+   "La gente con frecuencia dice que tengo un buen criterio espiritual.",
+   "Tengo mucha confianza de lograr grandes cosas para el reino de Dios.",
+   "Me gusta dar dinero a los que están en serias necesidades financieras.",
+   "Me gusta ministrar personas en hospitales, cárceles o asilos para consolarlos.",
+   "Con frecuencia tengo ideas dentro de mí que ofrecen soluciones prácticas a problemas difíciles.",
+   "Me gusta animar y dar consejos a los que están desanimados.",
+   "Tengo la habilidad de estudiar a fondo un pasaje de las Escrituras y luego compartirlo con otros.",
+   "Tengo la responsabilidad del crecimiento espiritual de uno o más jóvenes cristianos en este momento.",
+   "Otras personas me respetan como una autoridad en asuntos espirituales.",
+   "Tengo habilidad de aprender lenguas extranjeras.",
+   "Con frecuencia Dios me revela la dirección en la que Él desea que se mueva el Cuerpo de Cristo.",
+   "Disfruto desarrollar relaciones de personas que no son cristianas con la esperanza de decirles acerca de Jesús.",
+   "Cuando oigo de necesidades, siento carga de orar.",
+   "Me gustaría ayudar a pastores y otros líderes para que ellos se puedan enfocar en sus prioridades ministeriales.",
+   "Cuando le pido a la gente que me ayude con un ministerio importante de la iglesia, usualmente dicen que sí.",
+   "Me gusta entretener a los huéspedes y hacerles sentir \"en casa\" cuando están de visita.",
+   "Tengo iniciativa de servir a otros y lo disfruto, sin importar que tan pequeña sea la tarea.",
+   "Soy una persona muy organizada y hago planes, establezco metas y las alcanzo.",
+   "Soy buen juez del carácter y puedo descubrir a un farsante espiritual.",
+   "Por lo general doy un paso adelante y empiezo proyectos que otras personas no se atreven, y usualmente tengo éxito.",
+   "Con gusto doy dinero más allá de mi diezmo a la iglesia.",
+   "Siento compasión por las personas que están heridas y solas y me gusta pasar un buen tiempo con ellas para animarlas.",
+   "Dios me ha habilitado para elegir correctamente entre muchas opciones complejas en una decisión importante, cuando nadie más sabe qué hacer.",
+   "Me siento muy realizado cuando animo a otros, especialmente si se trata de su crecimiento espiritual.",
+   "Me gusta estudiar cuestiones difíciles acerca de la Palabra de Dios, y usualmente encuentro las respuestas rápidamente.",
+   "Me gusta estar involucrado en la vida de las personas y ayudarles a crecer espiritualmente.",
+   "Estaría dispuesto y emocionado de empezar una nueva iglesia.",
+   "Me puedo adaptar fácilmente a culturas, lenguajes y estilos de vidas diferentes a los míos, y me gustaría usar mi adaptabilidad para ministrar en países extranjeros.",
+   "Siempre hablaré alto de los principios cristianos con convicción, aun cuando esto no es popular.",
+   "Me es muy fácil invitar a una persona a aceptar a Cristo como su Salvador.",
+   "Tengo la pasión de orar por asuntos significativos para el reino de Dios y su voluntad para los cristianos.",
+   "Me gusta reemplazar a otros en tareas rutinarias para que puedan terminar proyectos importantes.",
+   "Puedo guiar y motivar a un grupo de personas a lograr una meta específica.",
+   "Me gusta conocer personas nuevas y presentarlas a los demás en el grupo.",
+   "Soy muy confiable para hacer las cosas a tiempo, y no necesito que me lo agradezcan ni tampoco necesito mucha alabanza.",
+   "Fácilmente delego grandes responsabilidades a otras personas.",
+   "Puedo distinguir entre lo correcto y lo incorrecto en asuntos espirituales complejos cuando otras personas parecen no darse cuenta.",
+   "Yo confío en la fidelidad de Dios para un buen futuro aun cuando estoy enfrentando grandes problemas.",
+   "No me importaría bajar mi nivel de vida para dar más a la iglesia y a otros en necesidad.",
+   "Yo quiero hacer lo que pueda por la gente necesitada a mi alrededor, aunque tenga que renunciar a algo.",
+   "La gente con frecuencia busca mi consejo cuando no saben qué hacer en una situación.",
+   "Siento una necesidad de desafiar a otros para que mejoren, especialmente en su crecimiento espiritual, levantándolos y no condenándolos.",
+   "Otros escuchan y disfrutan mis enseñanzas de las Escrituras.",
+   "Me preocupo por el bienestar espiritual de la gente y hago mi mejor esfuerzo para guiarlos a una vida conforme a Dios.",
+   "Soy aceptado como una autoridad espiritual en otras partes del país o del mundo.",
+   "Me gustaría presentar el Evangelio en una lengua extranjera, en otro país que no sea el mío.",
+   "Siento una necesidad de hablar los mensajes bíblicos de Dios, así la gente sabrá lo que Dios espera de ellos.",
+   "Me gusta decirle a otros cómo convertirse en cristianos e invitarlos a recibir a Jesucristo en sus vidas.",
+   "Muchas de mis oraciones por otros han sido contestadas por el Señor.",
+   "Me gusta ayudar a otros a terminar su trabajo, y no necesito mucho reconocimiento público.",
+   "La gente respeta mi opinión y sigue mis instrucciones.",
+   "Me gustaría usar mi casa para conocer a los recién llegados y a los visitantes de la iglesia.",
+   "Me gusta ayudar a la gente en cualquier tipo de necesidad y siento una satisfacción al suplirla.",
+   "Me siento cómodo tomando decisiones importantes, aun cuando son bajo presión.",
+   "La gente viene a mí por ayuda cuando necesitan distinguir entre una verdad espiritual y un error.",
+   "Frecuentemente ejercito mi fe por medio de la oración, y Dios contesta mis oraciones de manera poderosa.",
+   "Cuando doy dinero a alguien, no espero nada a cambio y con frecuencia doy anónimamente.",
+   "Cuando oigo de personas que no tienen trabajo y no pueden pagar sus cuentas, hago lo que puedo para ayudarlos.",
+   "Dios me habilita para aplicar apropiadamente verdades bíblicas a situaciones prácticas.",
+   "La gente responde bien cuando les animo a que sean todo lo que puedan ser para Dios.",
+   "Soy sistemático acercándome a un grupo de personas presentándoles lecciones bíblicas.",
+   "Ayudo a cristianos que se han apartado del Señor a encontrar su camino de regreso a una relación creciente con Él y a involucrarse en una iglesia local.",
+   "Me emocionaría mucho compartir el evangelio y formar nuevos grupos de cristianos en áreas donde no hay muchas iglesias.",
+   "No tengo prejuicios raciales y aprecio sinceramente a personas que son muy diferentes a mí.",
+   "Encuentro relativamente fácil aplicar promesas bíblicas a situaciones presentes, y estoy dispuesto a confrontar en amor, si es necesario.",
+   "Tengo un fuerte deseo de ayudar a los no cristianos a encontrar la Salvación por medio de Jesucristo.",
+   "La oración es mi ministerio favorito en la iglesia, y consistentemente paso mucho tiempo en ella."
+  ];
+
+  const GIFTS = [
+    {name:"Ayuda",
+     verse:"Romanos 16:1-2 · 1 Corintios 12:28",
+     msg:(n)=>`${n}sirves mejor entre bastidores. Notas lo que otros necesitan para que su trabajo avance, y lo haces sin buscar reconocimiento. La iglesia se sostiene gracias a manos como las tuyas.`,
+     verses:[
+       {ref:"Marcos 15:40-41", text:"También había algunas mujeres mirando de lejos; entre ellas estaban María Magdalena, María la madre de Santiago el menor y de José, y Salomé. Estas mujeres habían seguido a Jesús y lo habían ayudado cuando él estaba en Galilea."},
+       {ref:"Hechos 9:36", text:"Por aquel tiempo había en la ciudad de Jope una creyente llamada Tabitá, que en griego significa Dorcas. Esta mujer pasaba su vida haciendo el bien y ayudando a los necesitados."},
+       {ref:"Romanos 16:1-2", text:"Les recomiendo a nuestra hermana Febe, diaconisa en la iglesia de Cencreas. Recíbanla bien en el nombre del Señor, como se debe hacer entre los hermanos en la fe, y ayúdenla en todo lo que necesite, porque ha ayudado a muchos, y también a mí mismo."},
+       {ref:"1 Corintios 12:28", text:"Dios ha querido que en la iglesia haya, en primer lugar, apóstoles; en segundo lugar, profetas; en tercer lugar, maestros; luego personas que hacen milagros, y otras que curan enfermos, o que ayudan, o que dirigen, o que hablan en lenguas."}
+     ]},
+    {name:"Liderazgo",
+     verse:"Romanos 12:8 · Hebreos 13:17",
+     msg:(n)=>`${n}tienes la capacidad de ver el cuadro completo y mover a un grupo hacia una meta compartida. La gente te sigue porque confía en tu dirección. Úsalo para servir, no solo para dirigir.`,
+     verses:[
+       {ref:"Romanos 12:8", text:"El que haya recibido el don de animar a otros, que se dedique a animarlos. El que da, hágalo con sencillez; el que ocupa un puesto de responsabilidad, desempeñe su cargo con todo cuidado; el que ayuda a los necesitados, hágalo con alegría."},
+       {ref:"1 Timoteo 3:1-7", text:"Esto es muy cierto. Si alguien aspira al cargo de presidir la comunidad, a un buen trabajo aspira. Por eso, el que tiene este cargo ha de ser irreprensible. Debe ser esposo de una sola mujer y llevar una vida seria, juiciosa y respetable."},
+       {ref:"1 Timoteo 5:17", text:"Los ancianos que gobiernan bien la iglesia deben ser doblemente apreciados, especialmente los que se dedican a predicar y enseñar."},
+       {ref:"Hebreos 13:17", text:"Obedezcan a sus dirigentes y sométanse a ellos, porque ellos cuidan sin descanso de ustedes, sabiendo que tienen que rendir cuentas a Dios. Procuren hacerles el trabajo agradable y no penoso, pues lo contrario no sería de ningún provecho para ustedes."}
+     ]},
+    {name:"Hospitalidad",
+     verse:"Romanos 12:13 · 1 Pedro 4:9",
+     msg:(n)=>`${n}tienes el don de hacer que cualquiera se sienta bienvenido y en casa. Tu mesa y tu puerta abierta son, literalmente, un ministerio.`,
+     verses:[
+       {ref:"Hechos 16:14-15", text:"Una de ellas se llamaba Lidia; era de la ciudad de Tiatira y vendía telas finas de púrpura. A esta mujer, que adoraba a Dios y que estaba escuchando, el Señor la movió a poner toda su atención en lo que Pablo decía. Cuando fue bautizada, junto con su familia, nos rogó: «Si ustedes consideran que de verdad soy fiel al Señor, vengan a hospedarse en mi casa.» Y nos obligó a aceptar."},
+       {ref:"Romanos 12:13", text:"Hagan suyas las necesidades del pueblo santo; reciban bien a quienes los visitan."},
+       {ref:"Romanos 16:23", text:"Los saluda Gayo. Estoy alojado en su casa, que él pone a disposición de toda la iglesia. También los saluda Erasto, tesorero de la ciudad, y el hermano Cuarto."},
+       {ref:"1 Pedro 4:9", text:"Recíbanse unos a otros en sus casas, sin murmurar de nadie."},
+       {ref:"Hebreos 13:1-2", text:"No dejen de amarse unos a otros como hermanos. No se olviden de ser amables con los que lleguen a su casa, pues de esa manera, sin saberlo, algunos hospedaron ángeles."}
+     ]},
+    {name:"Servicio",
+     verse:"Gálatas 6:10 · Romanos 12:7",
+     msg:(n)=>`${n}identificas necesidades prácticas y actúas, sin importar cuán pequeña sea la tarea. Tu fidelidad silenciosa habla más que muchas palabras.`,
+     verses:[
+       {ref:"Hechos 6:1-7", text:"En aquel tiempo, como el número de los creyentes iba aumentando, los de habla griega comenzaron a quejarse de los de habla hebrea, diciendo que las viudas griegas no eran bien atendidas en la distribución diaria de ayuda. Los doce apóstoles reunieron a todos los creyentes, y les dijeron: —No está bien que nosotros dejemos de anunciar el mensaje de Dios para dedicarnos a la administración."},
+       {ref:"Romanos 12:7", text:"Si nos ha dado el don de servir a otros, sirvámoslos bien. El que haya recibido el don de enseñar, que se dedique a la enseñanza."},
+       {ref:"Gálatas 6:10", text:"Por eso, siempre que podamos, hagamos bien a todos, y especialmente a nuestros hermanos en la fe."},
+       {ref:"Tito 3:14", text:"Y que los nuestros aprendan también a hacer el bien y a ayudar en casos de necesidad, para que sus vidas sean útiles."},
+       {ref:"2 Timoteo 1:16-18", text:"Que el Señor tenga misericordia de la familia de Onesíforo, porque él muchas veces me trajo alivio y no se avergonzó de que yo estuviera preso. Al contrario, apenas llegó a Roma se puso a buscarme sin descanso, hasta que me encontró."}
+     ]},
+    {name:"Administración",
+     verse:"Lucas 14:28-30 · Hechos 6:1-7",
+     msg:(n)=>`${n}organizas personas e ideas para que las metas realmente se cumplan. Donde otros ven caos, tú ves un plan posible.`,
+     verses:[
+       {ref:"Lucas 14:28-30", text:"Si alguno de ustedes quiere construir una torre, ¿acaso no se sienta primero a calcular los gastos, para ver si tiene con qué terminarla? De otra manera, si pone los cimientos y después no puede terminarla, todos los que lo vean comenzarán a burlarse de él, diciendo: «Este hombre empezó a construir, pero no pudo terminar.»"},
+       {ref:"Hechos 6:1-7", text:"Los doce apóstoles reunieron a todos los creyentes, y les dijeron: —No está bien que nosotros dejemos de anunciar el mensaje de Dios para dedicarnos a la administración. Así que, hermanos, busquen entre ustedes siete hombres de confianza, entendidos y llenos del Espíritu Santo, para que les encarguemos estos trabajos."},
+       {ref:"1 Corintios 12:28", text:"Dios ha querido que en la iglesia haya, en primer lugar, apóstoles; en segundo lugar, profetas; en tercer lugar, maestros; luego personas que hacen milagros, y otras que curan enfermos, o que ayudan, o que dirigen, o que hablan en lenguas."}
+     ]},
+    {name:"Discernimiento",
+     verse:"1 Juan 4:1-6 · 1 Corintios 12:10",
+     msg:(n)=>`${n}percibes con claridad cuándo algo viene de Dios, del enemigo o simplemente de motivos humanos. Ese criterio protege a quienes te rodean.`,
+     verses:[
+       {ref:"Mateo 16:21-23", text:"A partir de entonces Jesús comenzó a explicar a sus discípulos que él tendría que ir a Jerusalén, y que los ancianos, los jefes de los sacerdotes y los maestros de la ley lo harían sufrir mucho. Entonces Pedro lo llevó aparte y comenzó a reprenderlo. Pero Jesús se volvió y le dijo a Pedro: —¡Apártate de mí, Satanás, pues eres un tropiezo para mí! Tú no ves las cosas como las ve Dios, sino como las ven los hombres."},
+       {ref:"Hechos 5:1-4", text:"Pero hubo uno, llamado Ananías, que junto con Safira, su esposa, vendió un terreno. Este hombre, de común acuerdo con su esposa, se quedó con una parte del dinero y puso la otra parte a disposición de los apóstoles. Pedro le dijo: —Ananías, ¿por qué dejaste que Satanás te dominara y te hiciera mentir al Espíritu Santo? No has mentido a los hombres, sino a Dios."},
+       {ref:"1 Juan 4:1-3", text:"Queridos hermanos, no crean ustedes a todos los que dicen estar inspirados por Dios, sino pónganlos a prueba, a ver si el espíritu que hay en ellos es de Dios o no. Porque el mundo está lleno de falsos profetas. Todo el que reconoce que Jesucristo vino como hombre verdadero, tiene el Espíritu de Dios."},
+       {ref:"Hechos 16:16-18", text:"Encontramos a una muchacha poseída por un espíritu de adivinación. Esta muchacha comenzó a seguirnos gritando: «¡Estos hombres son servidores del Dios altísimo!» Hasta que Pablo, ya molesto, se volvió y dijo al espíritu: —En el nombre de Jesucristo, te ordeno que salgas de ella. En aquel mismo momento el espíritu la dejó."},
+       {ref:"1 Corintios 12:10", text:"Unos reciben poder para hacer milagros, y otros tienen el don de profecía. A unos, Dios les da la capacidad de distinguir entre los espíritus falsos y el Espíritu verdadero, y a otros la capacidad de hablar en lenguas."}
+     ]},
+    {name:"Fe",
+     verse:"Romanos 4:18-21 · Hechos 11:22-24",
+     msg:(n)=>`${n}confías en Dios más allá de lo que se ve, incluso cuando nadie más lo hace. Tu confianza inspira a otros a creer también.`,
+     verses:[
+       {ref:"Hechos 11:22-24", text:"Los de la iglesia de Jerusalén, al conocer esta noticia, mandaron a Bernabé a Antioquía. Al llegar, Bernabé vio cómo Dios los había bendecido, y se alegró mucho. Les aconsejó a todos que con corazón firme siguieran fieles al Señor. Porque Bernabé era un hombre bueno, lleno del Espíritu Santo y de fe. Y así mucha gente se unió al Señor."},
+       {ref:"Romanos 4:18-21", text:"Cuando ya no había esperanza, Abraham creyó y tuvo esperanza, y así vino a ser «padre de muchas naciones». La fe de Abraham no se debilitó, aunque ya tenía casi cien años. No dudó ni desconfió de la promesa de Dios, sino que tuvo una fe más fuerte. Alabó a Dios, plenamente convencido de que Dios tiene poder para cumplir lo que promete."}
+     ]},
+    {name:"Dar",
+     verse:"2 Corintios 9:6-7 · Marcos 12:41-44",
+     msg:(n)=>`${n}das con alegría y generosidad, muchas veces en silencio. Ves tus recursos como una herramienta para el Reino, no como algo que retener.`,
+     verses:[
+       {ref:"Marcos 12:41-44", text:"Jesús estaba sentado frente a los cofres de las ofrendas, mirando cómo la gente echaba dinero en ellos. Muchos ricos echaban mucho dinero. En esto llegó una viuda pobre, y echó dos moneditas de muy poco valor. Entonces Jesús dijo: —Les aseguro que esta viuda pobre ha dado más que todos los otros; pues todos dan de lo que les sobra, pero ella, en su pobreza, ha dado todo lo que tenía para vivir."},
+       {ref:"Romanos 12:8", text:"El que da, hágalo con sencillez; el que ocupa un puesto de responsabilidad, desempeñe su cargo con todo cuidado; el que ayuda a los necesitados, hágalo con alegría."},
+       {ref:"2 Corintios 8:1-5", text:"Queremos contarles cómo se ha mostrado la bondad de Dios en las iglesias de Macedonia. A pesar de las pruebas, son muy felices; y a pesar de ser muy pobres, sus ofrendas han sido tan generosas como si fueran ricos. Ofrendaron espontáneamente según sus posibilidades, y aun más allá de ellas. Se ofrendaron a sí mismos, primero al Señor y luego a nosotros, conforme a la voluntad de Dios."},
+       {ref:"2 Corintios 9:6-7", text:"Acuérdense de esto: El que siembra poco, poco cosecha; el que siembra mucho, mucho cosecha. Cada uno debe dar según lo que haya decidido en su corazón, y no de mala gana o a la fuerza, porque Dios ama al que da con alegría."}
+     ]},
+    {name:"Misericordia",
+     verse:"Romanos 12:8 · 1 Tesalonicenses 5:14",
+     msg:(n)=>`${n}sientes el dolor de otros como propio y te acercas a quienes sufren cuando muchos se alejan. Esa compasión es, en sí misma, un consuelo.`,
+     verses:[
+       {ref:"Mateo 9:35-36", text:"Jesús recorría todos los pueblos y aldeas, enseñando en las sinagogas de cada lugar. Anunciaba la buena noticia del reino, y curaba toda clase de enfermedades y dolencias. Al ver a la gente, sintió compasión de ellos, porque estaban cansados y abatidos, como ovejas que no tienen pastor."},
+       {ref:"Marcos 9:41", text:"Cualquiera que les dé a ustedes aunque sólo sea un vaso de agua por ser ustedes de Cristo, les aseguro que tendrá su premio."},
+       {ref:"Romanos 12:8", text:"El que ayuda a los necesitados, hágalo con alegría."},
+       {ref:"1 Tesalonicenses 5:14", text:"También les encargamos, hermanos, que reprendan a los indisciplinados, que animen a los que están desanimados, que ayuden a los débiles y que tengan paciencia con todos."}
+     ]},
+    {name:"Sabiduría",
+     verse:"1 Corintios 2:6-13 · 1 Corintios 12:8",
+     msg:(n)=>`${n}aplicas la verdad bíblica a situaciones concretas con una claridad que ayuda a otros a decidir bien. La gente busca tu consejo por una razón.`,
+     verses:[
+       {ref:"Hechos 6:3", text:"Así que, hermanos, busquen entre ustedes siete hombres de confianza, entendidos y llenos del Espíritu Santo, para que les encarguemos estos trabajos."},
+       {ref:"Hechos 6:10", text:"Pero no podían hacerle frente, porque hablaba con la sabiduría que le daba el Espíritu Santo."},
+       {ref:"1 Corintios 2:6-7", text:"Sin embargo, entre los que ya han alcanzado la madurez en su fe sí usamos palabras de sabiduría. Pero no se trata de una sabiduría propia de este mundo. Se trata más bien de la sabiduría oculta de Dios, del designio secreto que él, desde la eternidad, ha tenido para nuestra gloria."},
+       {ref:"1 Corintios 12:8", text:"Por medio del Espíritu, a unos les concede que hablen con sabiduría; y a otros, por el mismo Espíritu, les concede que hablen con profundo conocimiento."}
+     ]},
+    {name:"Exhortación",
+     verse:"Hebreos 10:24-25 · Romanos 12:8",
+     msg:(n)=>`${n}sabes decir la palabra de ánimo o el desafío oportuno en el momento justo. Levantas a la gente en lugar de condenarla.`,
+     verses:[
+       {ref:"Hechos 14:22", text:"En estos lugares animaron a los creyentes, y recomendándoles que siguieran firmes en la fe, les dijeron que para entrar en el reino de Dios hay que sufrir muchas aflicciones."},
+       {ref:"Romanos 12:8", text:"El que haya recibido el don de animar a otros, que se dedique a animarlos."},
+       {ref:"1 Timoteo 4:13", text:"Mientras llego, dedícate a leer en público las Escrituras, a animar a los hermanos y a instruirlos."},
+       {ref:"Hebreos 10:24-25", text:"Busquemos la manera de ayudarnos unos a otros a tener más amor y a hacer el bien. No dejemos de asistir a nuestras reuniones, como hacen algunos, sino animémonos unos a otros; y tanto más cuanto que vemos que el día del Señor se acerca."}
+     ]},
+    {name:"Enseñanza",
+     verse:"Hechos 18:24-28 · Efesios 4:11-14",
+     msg:(n)=>`${n}estudias la Escritura a fondo y la explicas con orden y claridad. Otros entienden mejor la Palabra gracias a ti.`,
+     verses:[
+       {ref:"Hechos 18:24-28", text:"Por aquel tiempo llegó a Éfeso un judío llamado Apolo, que era de Alejandría. Era muy elocuente y conocía muy bien las Escrituras. Estaba instruido en el camino del Señor, y hablaba con mucho entusiasmo enseñando con claridad acerca de Jesús. Delante de todos contradecía a los judíos con razones que ellos no podían negar, y basándose en las Escrituras demostraba que Jesús era el Mesías."},
+       {ref:"Hechos 20:20-21", text:"Pero no dejé de anunciarles a ustedes nada de lo que era para su bien, enseñándoles públicamente y en sus casas. A judíos y a no judíos les he dicho que se vuelvan a Dios y crean en nuestro Señor Jesús."},
+       {ref:"1 Corintios 12:28", text:"Dios ha querido que en la iglesia haya, en primer lugar, apóstoles; en segundo lugar, profetas; en tercer lugar, maestros."},
+       {ref:"Efesios 4:11-14", text:"Y él mismo concedió a unos ser apóstoles y a otros profetas, a otros anunciar el evangelio y a otros ser pastores y maestros. Así preparó a los del pueblo santo para un trabajo de servicio, para la edificación del cuerpo de Cristo hasta que todos lleguemos a estar unidos por la fe y el conocimiento del Hijo de Dios."}
+     ]},
+    {name:"Pastor",
+     verse:"Juan 10:1-18 · 1 Pedro 5:1-3",
+     msg:(n)=>`${n}cuidas del crecimiento espiritual de quienes tienes cerca, a largo plazo y de forma personal. Construyes comunidad allí donde vas.`,
+     verses:[
+       {ref:"Juan 10:11-14", text:"Yo soy el buen pastor. El buen pastor da su vida por las ovejas. Yo soy el buen pastor; yo conozco a mis ovejas y ellas me conocen a mí, así como el Padre me conoce a mí y yo conozco al Padre; y yo doy mi vida por las ovejas."},
+       {ref:"Efesios 4:11-14", text:"Y él mismo concedió a unos ser apóstoles y a otros profetas, a otros anunciar el evangelio y a otros ser pastores y maestros. Así preparó a los del pueblo santo para un trabajo de servicio."},
+       {ref:"1 Timoteo 3:1-7", text:"Si alguien aspira al cargo de presidir la comunidad, a un buen trabajo aspira. El que tiene este cargo ha de ser irreprensible. Debe saber gobernar bien su casa; porque si uno no sabe gobernar su propia casa, ¿cómo podrá cuidar de la iglesia de Dios?"},
+       {ref:"1 Pedro 5:1-3", text:"Quiero aconsejar ahora a los ancianos de las congregaciones: Cuiden de las ovejas de Dios que han sido puestas a su cargo; háganlo de buena voluntad, como Dios quiere, y no forzadamente ni por ambición de dinero. Compórtense no como si ustedes fueran los dueños de los que están a su cuidado, sino procurando ser un ejemplo para ellos."}
+     ]},
+    {name:"Apóstol",
+     verse:"Hechos 15:22-35 · Efesios 4:11-14",
+     msg:(n)=>`${n}tienes espíritu de pionero: abres camino donde otros aún no se atreven, y das liderazgo espiritual más allá de un solo grupo.`,
+     verses:[
+       {ref:"Hechos 15:22-27", text:"Los apóstoles y los ancianos, de común acuerdo con toda la iglesia, decidieron escoger a algunos de ellos y enviarlos a Antioquía con Pablo y Bernabé. Escogieron a Judas, llamado Barsabás, y a Silas, que tenían buena reputación entre los hermanos."},
+       {ref:"1 Corintios 12:28", text:"Dios ha querido que en la iglesia haya, en primer lugar, apóstoles; en segundo lugar, profetas; en tercer lugar, maestros."},
+       {ref:"2 Corintios 12:12", text:"Los sufrimientos que soporté con paciencia, los milagros, maravillas y prodigios de que ustedes fueron testigos, son la prueba de que soy un verdadero apóstol."},
+       {ref:"Gálatas 2:7-10", text:"Reconocieron que Dios me había encargado el trabajo de anunciar el evangelio a los no judíos, así como a Pedro le había encargado el trabajo de anunciarlo a los judíos. Santiago, Cefas y Juan, que eran tenidos por columnas de la iglesia, nos dieron la mano a mí y a Bernabé. Solamente nos pidieron que nos acordáramos de los pobres, cosa que he procurado hacer con todo cuidado."}
+     ]},
+    {name:"Misionero",
+     verse:"Hechos 13:2-3 · Romanos 10:15",
+     msg:(n)=>`${n}te adaptas con facilidad a otras culturas y lenguas, y eso te permite ministrar con eficacia fuera de tu propio contexto.`,
+     verses:[
+       {ref:"Hechos 8:4", text:"Pero los que tuvieron que salir de Jerusalén anunciaban la buena noticia por dondequiera que iban."},
+       {ref:"Hechos 13:2-3", text:"Un día, mientras estaban celebrando el culto al Señor y ayunando, el Espíritu Santo dijo: «Sepárenme a Bernabé y a Saulo para el trabajo al cual los he llamado.» Entonces, después de orar y ayunar, les impusieron las manos y los despidieron."},
+       {ref:"Hechos 22:21", text:"Pero el Señor me dijo: «Ponte en camino, que voy a enviarte a naciones lejanas.»"},
+       {ref:"Romanos 10:15", text:"¿Y cómo van a anunciar el mensaje, si no son enviados? Como dice la Escritura: «¡Qué hermosa es la llegada de los que traen buenas noticias!»"}
+     ]},
+    {name:"Profecía",
+     verse:"Hechos 26:24-29 · 1 Corintios 14:1-4",
+     msg:(n)=>`${n}declaras la verdad de Dios con valentía, aunque no sea popular, llamando a otros a vivir en justicia.`,
+     verses:[
+       {ref:"Hechos 2:37-38", text:"Cuando los allí reunidos oyeron esto, se afligieron profundamente, y preguntaron a Pedro y a los otros apóstoles: —Hermanos, ¿qué debemos hacer? Pedro les contestó: —Vuélvanse a Dios y bautícese cada uno en el nombre de Jesucristo, para que Dios les perdone sus pecados, y así él les dará el Espíritu Santo."},
+       {ref:"Hechos 7:51-53", text:"Ustedes siempre han sido tercos, y tienen oídos y corazón paganos. Siempre están en contra del Espíritu Santo. Son iguales que sus antepasados. ¿A cuál de los profetas no maltrataron los antepasados de ustedes? Ellos mataron a quienes habían hablado de la venida de aquel que es justo."},
+       {ref:"1 Tesalonicenses 1:5", text:"Pues cuando nosotros les anunciamos el evangelio, no fue solamente con palabras, sino que lo hicimos también con demostraciones del poder de Dios y de la actividad del Espíritu Santo, y con una gran abundancia de gracias."},
+       {ref:"1 Corintios 14:1-4", text:"Procuren tener amor, y al mismo tiempo aspiren a que Dios les dé dones espirituales, especialmente el de profecía. El que profetiza habla a los hombres para edificarlos, animarlos y consolarlos. El que profetiza, edifica a la iglesia."}
+     ]},
+    {name:"Evangelismo",
+     verse:"Hechos 8:26-40 · Efesios 4:11-14",
+     msg:(n)=>`${n}compartes las buenas nuevas de Jesús de forma natural y con resultados: la gente responde cuando les hablas de Él.`,
+     verses:[
+       {ref:"Hechos 8:5-6", text:"Felipe, uno de ellos, se dirigió a la principal ciudad de Samaria y comenzó a hablarles de Cristo. La gente se reunía, y todos escuchaban con atención lo que decía Felipe, pues veían las señales milagrosas hechas por él."},
+       {ref:"Hechos 8:35", text:"Entonces Felipe, tomando como punto de partida el lugar de la Escritura que el etíope leía, le anunció la buena noticia acerca de Jesús."},
+       {ref:"Hechos 14:21", text:"Después de anunciar la buena noticia en Derbe, donde ganaron muchos creyentes, volvieron a Listra, a Iconio y a Antioquía."},
+       {ref:"Hechos 21:8", text:"Al día siguiente salimos y llegamos a Cesarea. Fuimos a casa de Felipe el evangelista, que era uno de los siete ayudantes de los apóstoles, y nos quedamos con él."},
+       {ref:"Efesios 4:11-14", text:"Y él mismo concedió a unos ser apóstoles y a otros profetas, a otros anunciar el evangelio y a otros ser pastores y maestros. Así preparó a los del pueblo santo para un trabajo de servicio."}
+     ]},
+    {name:"Intercesión",
+     verse:"Colosenses 1:9-12 · Santiago 5:14-16",
+     msg:(n)=>`${n}sostienes a otros en oración durante largo tiempo, y con frecuencia ves esas oraciones contestadas de forma concreta.`,
+     verses:[
+       {ref:"Colosenses 1:9-12", text:"Por esto nosotros, desde el día que lo supimos, no hemos dejado de orar por ustedes y de pedir a Dios que los haga conocer plenamente su voluntad y les dé toda clase de sabiduría y entendimiento espiritual. Así podrán portarse como deben hacerlo los que son del Señor, haciendo siempre lo que a él le agrada."},
+       {ref:"Colosenses 4:12-13", text:"Les manda saludos Epafras, un siervo de Cristo Jesús; él es uno de ustedes, y siempre está rogando por ustedes en sus oraciones, para que se mantengan perfectamente firmes, entregados del todo a hacer la voluntad de Dios. Yo soy testigo de lo mucho que Epafras se preocupa por ustedes."},
+       {ref:"Santiago 5:14-16", text:"Si alguno está enfermo, que llame a los ancianos de la iglesia, para que oren por él y en el nombre del Señor lo unjan con aceite. Y cuando oren con fe, el enfermo sanará, y el Señor lo levantará. Por eso, confiésense unos a otros sus pecados, y oren unos por otros para ser sanados. La oración fervorosa del justo tiene mucho poder."}
+     ]}
+  ];
+
+  const SCALE = [
+    {v:0,l:"Nada"},{v:1,l:"Un poco"},{v:2,l:"Moderado"},{v:3,l:"Bastante"},{v:4,l:"Mucho"}
+  ];
+
+  const STORAGE_KEY = "dones-espirituales-progreso";
+
+  // ---------- STATE ----------
+  let state = {
+    name: "",
+    answers: {},      // { "1": 3, "2": 0, ... }
+    current: 0,       // index into QUESTIONS
+    startedAt: null,
+    finished: false
+  };
+
+  let hasStorage = typeof window.storage !== "undefined";
+
+  // ---------- STORAGE HELPERS ----------
+  async function loadProgress(){
+    if(!hasStorage) return null;
+    try{
+      const res = await window.storage.get(STORAGE_KEY, false);
+      if(res && res.value){
+        return JSON.parse(res.value);
+      }
+    }catch(e){ /* key not found or error */ }
+    return null;
+  }
+
+  let saveTimer = null;
+  function saveProgress(){
+    if(!hasStorage) return;
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(async ()=>{
+      try{
+        await window.storage.set(STORAGE_KEY, JSON.stringify(state), false);
+        flashSaved();
+      }catch(e){ console.error("No se pudo guardar el progreso", e); }
+    }, 250);
+  }
+
+  function flashSaved(){
+    const tag = document.getElementById("savedTag");
+    tag.style.opacity = "1";
+    clearTimeout(flashSaved._t);
+    flashSaved._t = setTimeout(()=>{ tag.style.opacity = "0.35"; }, 900);
+  }
+
+  async function clearProgress(){
+    if(!hasStorage) return;
+    try{ await window.storage.delete(STORAGE_KEY, false); }catch(e){ /* already gone */ }
+  }
+
+  // ---------- SCREENS ----------
+  function showScreen(id){
+    document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+    window.scrollTo({top:0, behavior:"instant" in window ? "instant" : "auto"});
+  }
+
+  // ---------- WELCOME ----------
+  async function initWelcome(){
+    const saved = await loadProgress();
+    if(saved && Object.keys(saved.answers||{}).length > 0 && !saved.finished){
+      state = Object.assign(state, saved);
+      const answered = Object.keys(state.answers).length;
+      document.getElementById("resumeBanner").style.display = "block";
+      document.getElementById("resumeText").textContent =
+        `${state.name ? state.name + ", tienes" : "Tienes"} un test en progreso: ${answered} de 72 respondidas.`;
+    } else if(saved && saved.finished){
+      state = Object.assign(state, saved);
+      document.getElementById("resumeBanner").style.display = "block";
+      document.getElementById("resumeText").textContent =
+        `${state.name ? state.name + ", ya" : "Ya"} completaste este test antes.`;
+      document.getElementById("btnResume").textContent = "Ver mis resultados";
+    }
+  }
+
+  document.getElementById("btnStart").addEventListener("click", ()=>{
+    state.name = document.getElementById("nameInput").value.trim();
+    state.answers = {};
+    state.current = 0;
+    state.finished = false;
+    state.startedAt = Date.now();
+    saveProgress();
+    startQuiz();
+  });
+
+  document.getElementById("btnResume").addEventListener("click", ()=>{
+    if(state.finished){
+      renderResults();
+      showScreen("screen-results");
+    } else {
+      startQuiz();
+    }
+  });
+
+  document.getElementById("btnRestartFromBanner").addEventListener("click", async ()=>{
+    await clearProgress();
+    state = {name:"", answers:{}, current:0, startedAt:null, finished:false};
+    document.getElementById("resumeBanner").style.display = "none";
+    document.getElementById("nameInput").value = "";
+  });
+
+  // ---------- QUIZ ----------
+  function startQuiz(){
+    showScreen("screen-quiz");
+    renderQuestion();
+  }
+
+  function renderQuestion(){
+    const i = state.current;
+    const qn = i+1;
+    document.getElementById("qNumber").textContent = String(qn).padStart(2,"0") + " / 72";
+    document.getElementById("qText").textContent = QUESTIONS[i];
+    document.getElementById("progressText").textContent = `Pregunta ${qn} de 72`;
+    document.getElementById("progressFill").style.width = ((i)/72*100) + "%";
+
+    const scaleWrap = document.getElementById("scaleButtons");
+    scaleWrap.innerHTML = "";
+    const current = state.answers[qn];
+    SCALE.forEach(opt=>{
+      const btn = document.createElement("button");
+      btn.className = "scale-btn" + (current === opt.v ? " selected" : "");
+      btn.setAttribute("aria-label", opt.v + " - " + opt.l);
+      btn.innerHTML = `<span class="num">${opt.v}</span><span class="lbl">${opt.l}</span>`;
+      btn.addEventListener("click", ()=> selectAnswer(qn, opt.v));
+      scaleWrap.appendChild(btn);
+    });
+
+    document.getElementById("btnPrev").disabled = (i === 0);
+  }
+
+  function selectAnswer(qn, val){
+    state.answers[qn] = val;
+    saveProgress();
+    renderQuestion();
+    setTimeout(()=>{
+      if(state.current < 71){
+        state.current++;
+        renderQuestion();
+        saveProgress();
+      } else {
+        finishQuiz();
+      }
+    }, 220);
+  }
+
+  document.getElementById("btnPrev").addEventListener("click", ()=>{
+    if(state.current > 0){
+      state.current--;
+      renderQuestion();
+      saveProgress();
+    }
+  });
+
+  document.getElementById("btnPause").addEventListener("click", ()=>{
+    saveProgress();
+    showScreen("screen-welcome");
+    initWelcome();
+  });
+
+  document.addEventListener("keydown",(e)=>{
+    if(!document.getElementById("screen-quiz").classList.contains("active")) return;
+    if(["0","1","2","3","4"].includes(e.key)){
+      selectAnswer(state.current+1, parseInt(e.key,10));
+    } else if(e.key === "ArrowLeft"){
+      document.getElementById("btnPrev").click();
+    }
+  });
+
+  function finishQuiz(){
+    state.finished = true;
+    saveProgress();
+    renderResults();
+    showScreen("screen-results");
+  }
+
+  // ---------- SCORING ----------
+  function computeScores(){
+    const scores = new Array(18).fill(0);
+    for(let qn=1; qn<=72; qn++){
+      const idx = (qn-1) % 18;
+      scores[idx] += (state.answers[qn] || 0);
+    }
+    return scores;
+  }
+
+  // ---------- RESULTS ----------
+  function renderResults(){
+    const scores = computeScores();
+    const max = Math.max(...scores, 1);
+    const ranked = GIFTS.map((g,idx)=>({...g, idx, score:scores[idx]}))
+                        .sort((a,b)=> b.score - a.score);
+    const topScore = ranked[0].score;
+    const top = ranked.filter(g=> g.score === topScore).slice(0,3);
+    const rest = ranked.filter(g=> !top.includes(g)).slice(0, Math.max(0, 3-top.length));
+    const topGifts = top.concat(rest).slice(0,3);
+
+    document.getElementById("resTitle").textContent =
+      topGifts.length > 1 ? "Tus dones principales" : "Tu don principal";
+    document.getElementById("resSubtitle").textContent =
+      state.name ? `${state.name}, esto es lo que tus respuestas revelan.` : "Esto es lo que tus respuestas revelan.";
+
+    // top gift cards
+    const wrap = document.getElementById("topGifts");
+    wrap.innerHTML = "";
+    topGifts.forEach((g,i)=>{
+      const nameForMsg = state.name ? `${state.name}, ` : "";
+      const card = document.createElement("div");
+      card.className = "gift-card" + (i===0 ? " rank1" : "");
+
+      // Build verses HTML
+      let versesHTML = '';
+      if(g.verses && g.verses.length > 0){
+        versesHTML = '<div class="gift-verses-section"><div class="gift-verses-title">📖 Versículos relacionados — Dios Habla Hoy</div>';
+        g.verses.forEach((v, vi) => {
+          const toggleId = `verse-toggle-${g.idx}-${vi}`;
+          const contentId = `verse-content-${g.idx}-${vi}`;
+          versesHTML += `
+            <button class="verse-toggle" id="${toggleId}" aria-expanded="false" aria-controls="${contentId}" onclick="this.classList.toggle('open');document.getElementById('${contentId}').classList.toggle('open');this.setAttribute('aria-expanded',this.classList.contains('open'))">
+              <span class="verse-ref">${v.ref}</span>
+              <span class="verse-arrow" aria-hidden="true">▼</span>
+            </button>
+            <div class="verse-content" id="${contentId}" role="region" aria-label="${v.ref}">
+              ${v.text}
+              <span class="verse-version">— Dios Habla Hoy (DHH)</span>
+            </div>`;
+        });
+        versesHTML += '</div>';
+      }
+
+      card.innerHTML = `
+        <div class="gift-top-row">
+          <span class="gift-name">${i+1}. ${g.name}</span>
+          <span class="gift-score">${g.score} / 16</span>
+        </div>
+        <div class="gift-verse">${g.verse}</div>
+        <p class="gift-msg">${g.msg(nameForMsg)}</p>
+        ${versesHTML}
+      `;
+      wrap.appendChild(card);
+    });
+
+    // all bars, sorted desc — collapsible
+    const barsWrap = document.getElementById("allBars");
+    barsWrap.innerHTML = "";
+    ranked.forEach(g=>{
+      const row = document.createElement("div");
+      row.className = "bar-row";
+      const pct = (g.score / 16) * 100;
+      row.innerHTML = `
+        <span class="bar-label">${g.name}</span>
+        <span class="bar-track"><span class="bar-fill" style="width:${pct}%"></span></span>
+        <span class="bar-val">${g.score}</span>
+      `;
+      barsWrap.appendChild(row);
+    });
+
+    // Reset toggle state
+    const toggle = document.getElementById("allScoresToggle");
+    const content = document.getElementById("allScoresContent");
+    toggle.classList.remove("open");
+    content.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+
+    drawWheel(scores, max, topGifts.map(g=>g.idx));
+  }
+
+  // All scores toggle
+  document.getElementById("allScoresToggle").addEventListener("click", function(){
+    this.classList.toggle("open");
+    const content = document.getElementById("allScoresContent");
+    content.classList.toggle("open");
+    this.setAttribute("aria-expanded", content.classList.contains("open"));
+  });
+
+  function drawWheel(scores, max, highlightIdx){
+    const svg = document.getElementById("wheelSvg");
+    const cx=160, cy=160, rMax=128, rMin=34;
+    const n = scores.length;
+    const slice = (Math.PI*2)/n;
+    let paths = "";
+    for(let i=0;i<n;i++){
+      const val = scores[i]/max;
+      const r = rMin + val*(rMax-rMin);
+      const a0 = -Math.PI/2 + i*slice + slice*0.06;
+      const a1 = -Math.PI/2 + (i+1)*slice - slice*0.06;
+      const x0 = cx + r*Math.cos(a0), y0 = cy + r*Math.sin(a0);
+      const x1 = cx + r*Math.cos(a1), y1 = cy + r*Math.sin(a1);
+      const ix0 = cx + rMin*Math.cos(a0), iy0 = cy + rMin*Math.sin(a0);
+      const ix1 = cx + rMin*Math.cos(a1), iy1 = cy + rMin*Math.sin(a1);
+      const isTop = highlightIdx.includes(i);
+      const fill = isTop ? "url(#gradGold)" : "rgba(243,236,218,0.10)";
+      paths += `<path d="M${ix0},${iy0} L${x0},${y0} A${r},${r} 0 0 1 ${x1},${y1} L${ix1},${iy1} A${rMin},${rMin} 0 0 0 ${ix0},${iy0} Z" fill="${fill}" stroke="${isTop ? '#E3B95C' : 'rgba(243,236,218,0.15)'}" stroke-width="1"/>`;
+    }
+    // ring guides
+    let rings = "";
+    [0.33,0.66,1].forEach(f=>{
+      const rr = rMin + f*(rMax-rMin);
+      rings += `<circle cx="${cx}" cy="${cy}" r="${rr}" fill="none" stroke="rgba(243,236,218,0.07)" stroke-width="1"/>`;
+    });
+
+    svg.innerHTML = `
+      <defs>
+        <radialGradient id="gradGold" cx="50%" cy="50%" r="70%">
+          <stop offset="0%" stop-color="#E3B95C"/>
+          <stop offset="100%" stop-color="#8a6a26"/>
+        </radialGradient>
+      </defs>
+      ${rings}
+      ${paths}
+      <circle cx="${cx}" cy="${cy}" r="${rMin-3}" fill="#141B2E" stroke="#C89B3C" stroke-width="1.2"/>
+    `;
+  }
+
+  document.getElementById("btnRetake").addEventListener("click", async ()=>{
+    await clearProgress();
+    state = {name:"", answers:{}, current:0, startedAt:null, finished:false};
+    document.getElementById("nameInput").value = "";
+    document.getElementById("resumeBanner").style.display = "none";
+    showScreen("screen-welcome");
+  });
+
+  document.getElementById("btnCopy").addEventListener("click", ()=>{
+    const scores = computeScores();
+    const ranked = GIFTS.map((g,idx)=>({name:g.name, score:scores[idx]})).sort((a,b)=>b.score-a.score);
+    let text = `Mis dones espirituales${state.name ? " — " + state.name : ""}:\n\n`;
+    ranked.forEach((g,i)=>{ text += `${i+1}. ${g.name}: ${g.score}/16\n`; });
+    navigator.clipboard.writeText(text).then(()=>{
+      const btn = document.getElementById("btnCopy");
+      const orig = btn.textContent;
+      btn.textContent = "Copiado ✓";
+      setTimeout(()=> btn.textContent = orig, 1500);
+    }).catch(()=>{
+      alert(text);
+    });
+  });
+
+  // ---------- INIT ----------
+  initWelcome();
+})();
+</script>
+</body>
+</html>
